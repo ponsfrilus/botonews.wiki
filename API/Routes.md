@@ -13,6 +13,7 @@
 | `/site`                        | GET    | Get site API doc                                    |
 | `/site/all`                    | GET    | Get sites list                                      |
 | `/site/all/{params}`           | GET    | Get sites list with params                          |
+| `/site{id}`                    | Get    | Get the site's feed link                            |
 | `/site{id}`                    | DELETE | Delete the site's feed link                         |
 | `/site{id}`                    | PUT    | Add new feed link                                   |
 | `/news`                        | GET    | Get news API doc                                    |
